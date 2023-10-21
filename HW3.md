@@ -2,7 +2,7 @@
 
 <img width="402" alt="스크린샷 2023-10-21 오후 11 41 00" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/714e7ef1-551e-4179-b81e-26a9903d03b3">
 
-<h4>Home 화면입니다!</h4>
+<h3>Home 화면입니다!</h3>
 오른쪽 상단에 넷플릭스 로고 버튼과 차례대로 TV Shows Movie My List 버튼을 추가하였습니다.
 
 "Previews","Continue Watching for MinSeop Kim", "My List", "Europe movie", "Romance/Drama", "Action/Thriller"
