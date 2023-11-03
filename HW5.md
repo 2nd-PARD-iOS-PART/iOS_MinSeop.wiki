@@ -17,3 +17,6 @@ Home 또는 Search 페이지에서 영화 하나를 선택하면, 선택한 영�
 
 <img width="386" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/24f4478b-6d23-467f-9ff5-fbc8dfc0bbf6">
 <img width="365" alt="스크린샷 2023-11-03 오후 11 35 25" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/1d1d973e-00a2-4e08-a007-0d5db03bbb11">
+
+(Home 화면 또는 Search 화면의 셀을 클릭 했을 때 나오는 화면인데 셀 데이터 연결을 구현하지 못했습니다.
+그래서 임시로 FifthViewController 화면에 코드를 넣어놨습니다.)
