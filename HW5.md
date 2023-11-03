@@ -1,7 +1,7 @@
 <h4> Coming Soon 화면입니다!! </h4>
 
 화면의 상단 왼쪽에 알림 아이콘과, notification이라는 title을 만들었습니다.
-그리고 각 셀에는 영화의 이미지와 영화의 제목과 소제목을 나타내고 있습니다.
+\n 그리고 각 셀에는 영화의 이미지와 영화의 제목과 소제목을 나타내고 있습니다.
 
 <img width="397" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/a377ffc6-95cc-46f8-aa0e-6c648d400070">
 
