@@ -1,4 +1,4 @@
-![image](https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/f57c00e1-36d3-4060-afff-e2b6c7579925)
+<img width="410" alt="스크린샷 2023-11-03 오후 10 47 04" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/7cf1ad13-7846-408f-8f70-872526adc368">
 
 <h4> Search 화면입니다!! </h4>
 
