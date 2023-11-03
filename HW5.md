@@ -16,4 +16,4 @@ Home 또는 Search 페이지에서 영화 하나를 선택하면, 선택한 영�
 그리고 하단에 탭뷰를 이용하여 에피소드, 콜렉션, 더 좋아하는 것, 트레일러 등을 볼 수 있습니다.
 
 <img width="386" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/24f4478b-6d23-467f-9ff5-fbc8dfc0bbf6">
-
+<img width="365" alt="스크린샷 2023-11-03 오후 11 35 25" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/1d1d973e-00a2-4e08-a007-0d5db03bbb11">
