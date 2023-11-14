@@ -1,10 +1,10 @@
 ## 🍎 6차 과제 _ 김민섭
 
 ## 🍎 구현한 화면 및 설명
-<img width="444" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/770df005-903e-42e8-8604-083dbcd99232">
-<img width="429" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/9d2530c9-a192-4227-96fc-9c364b0c8016">
 
 ### 📌 **Downloads 탭의 화면** & ** Downloads 탭의 스크롤 시 화면**
+<img width="444" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/770df005-903e-42e8-8604-083dbcd99232">
+<img width="429" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/9d2530c9-a192-4227-96fc-9c364b0c8016">
 
 fourthViewController의 화면과 realm을 연결 하고 
 
