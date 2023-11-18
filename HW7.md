@@ -27,5 +27,9 @@
 
 <img width="429" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/76fcfe8b-453a-43e8-b733-9862d1d968e3">
 
+🔵 이미지를 클릭 했을 시 나오는 상세 화면입니다.
+ - Edit과 Delete 버튼을 눌러 데이터 수정 및 삭제를 할 수 있습니다.
+
+✅  edit 버튼을 누르면 이름은 수정할 수 없고, 나이(숫자), 파트(영어), 이미지를 수정하여 서버에 PATCH 해주세요.
 
 <br>
