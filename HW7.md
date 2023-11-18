@@ -30,6 +30,13 @@
 🔵 이미지를 클릭 했을 시 나오는 상세 화면입니다.
  - Edit과 Delete 버튼을 눌러 데이터 수정 및 삭제를 할 수 있습니다.
 
-✅  edit 버튼을 누르면 이름은 수정할 수 없고, 나이(숫자), 파트(영어), 이미지를 수정하여 서버에 PATCH 해주세요.
+✅  edit 버튼을 누르면 이름은 수정할 수 없고, 나이(숫자), 파트(영어), 이미지를 수정하여 서버에 PATCH 할 수 있습니다.
+
+<img width="419" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/9e6a6cef-6d51-4afb-9752-d2365ed444c2">
+
+✅  Delete 버튼을 누르면, 해당 데이터가 서버에서 삭제되게 해주세요.
+
+
+<img width="424" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/562bdc8f-678a-452d-bfbe-f8ffc1a6e077">
 
 <br>
