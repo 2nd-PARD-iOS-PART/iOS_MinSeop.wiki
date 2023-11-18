@@ -6,6 +6,7 @@
 
 <img width="434" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/93f224ee-56ba-4fb6-b16a-410e59003d55">
 
+
 URL Session_Server 홈 화면입니다!
 <img width="460" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/c010cf17-0c9f-443e-a266-6395b4ddc598">
 
@@ -17,6 +18,7 @@ URL Session_Server 홈 화면입니다!
 
 
 ✅ 추가 버튼을 눌렀을 때, 이름(한글), 나이(숫자), 파트(영어), 이미지를 추가하는 모달이 나옵니다.
+
 ✅ 모달의 ‘추가하기’ 버튼을 누르면, 서버에 데이터가 POST 됩니다.
 
 <img width="429" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/76fcfe8b-453a-43e8-b733-9862d1d968e3">
