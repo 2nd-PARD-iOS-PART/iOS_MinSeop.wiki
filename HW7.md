@@ -37,6 +37,6 @@
 
 <img width="424" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/562bdc8f-678a-452d-bfbe-f8ffc1a6e077">
 
-✅  Delete 버튼을 누르면, 해당 데이터가 서버에서 삭제됩니다.
+✅  Delete 버튼을 누르고 확인을 누르면, 해당 데이터가 서버에서 삭제됩니다.
 
 <br>
