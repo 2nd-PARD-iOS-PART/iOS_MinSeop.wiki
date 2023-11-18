@@ -5,6 +5,7 @@
 ### 📌 URL Session_Server 화면 ** & ** URL Session_Server 스크롤 시 화면**
 
 <img width="434" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/93f224ee-56ba-4fb6-b16a-410e59003d55">
+
 🩶 URL Session_Server 홈 화면입니다!
 
 
