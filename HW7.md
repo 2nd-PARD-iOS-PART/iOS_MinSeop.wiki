@@ -36,6 +36,7 @@
 ✅  edit 버튼을 누르면 이름은 수정할 수 없고, 나이(숫자), 파트(영어), 이미지를 수정하여 서버에 PATCH 할 수 있습니다.
 
 <img width="424" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/562bdc8f-678a-452d-bfbe-f8ffc1a6e077">
+
 ✅  Delete 버튼을 누르면, 해당 데이터가 서버에서 삭제됩니다.
 
 <br>
