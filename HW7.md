@@ -10,14 +10,18 @@
 URL Session_Server 홈 화면입니다!
 <img width="460" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/c010cf17-0c9f-443e-a266-6395b4ddc598">
 
+
 홈화면을 스크롤해서 내리는 경우의 화면입니다.
 
+
 <img width="405" alt="image" src="https://github.com/2nd-PARD-iOS-PART/iOS_MinSeop/assets/122345560/a266a0ab-551b-41d0-94df-79074cf6109b">
+
 
 추가를 눌렀을 때 나오는 상세 화면입니다.
 
 
 ✅ 추가 버튼을 눌렀을 때, 이름(한글), 나이(숫자), 파트(영어), 이미지를 추가하는 모달이 나옵니다.
+
 
 ✅ 모달의 ‘추가하기’ 버튼을 누르면, 서버에 데이터가 POST 됩니다.
 
